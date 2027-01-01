@@ -1,7 +1,7 @@
 {
   "name": "writing-skills",
   "displayName": "Writing Skills: Plain Language, Press Releases and Style Guides",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "description": "Rewrite or draft text to a named standard: plain language, AP-style press releases, GOV.UK, Microsoft and Google developer style guides, business memos, blameless postmortems, Amazon PR/FAQs, and removing signs of AI writing. Each skill has clear rules and worked examples. No account needed. 21 skills, including 7 character voices.",
   "author": {
     "name": "Atlan",
@@ -24,7 +24,6 @@
     "humanize",
     "atlan"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/atlan-oss/writing-skills#readme",
   "supportUrl": "https://github.com/atlan-oss/writing-skills/issues",
   "privacyPolicyUrl": "https://github.com/atlan-oss/writing-skills/blob/main/PRIVACY.md"
