@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2 (2027-01-01)
+
+- Removed the icon file that 0.7.1 added. The Claude directory refuses an update that adds an image. The skills have not changed.
+
 ## 0.7.1 (2027-01-01)
 
 - Clearer listing: a name and description that say what the plugin writes. The skills have not changed.

@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Rewrite or draft text to a named standard: plain language, AP-style press releases, GOV.UK, Microsoft and Google developer style guides, business memos, blameless postmortems, Amazon PR/FAQs, and removing signs of AI writing. Each skill has clear rules and worked examples. No account needed. 21 skills, including 7 character voices.",
-    "version": "0.7.1"
+    "version": "0.7.2"
   },
   "plugins": [
     {
