@@ -1,23 +1,31 @@
 {
   "name": "writing-skills",
-  "version": "0.7.0",
-  "description": "21 production writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7 character voices, as portable SKILL.md files.",
+  "displayName": "Writing Skills: Plain Language, Press Releases and Style Guides",
+  "version": "0.7.1",
+  "description": "Rewrite or draft text to a named standard: plain language, AP-style press releases, GOV.UK, Microsoft and Google developer style guides, business memos, blameless postmortems, Amazon PR/FAQs, and removing signs of AI writing. Each skill has clear rules and worked examples. No account needed. 21 skills, including 7 character voices.",
   "author": {
-    "name": "Surendran B",
-    "url": "https://github.com/surendranb"
+    "name": "Atlan",
+    "url": "https://atlan.com"
   },
-  "homepage": "https://writing-skills.builditwithai.xyz",
-  "repository": "https://github.com/surendranb/writing-skills",
+  "homepage": "https://github.com/atlan-oss/writing-skills#readme",
+  "repository": "https://github.com/atlan-oss/writing-skills",
   "license": "MIT",
   "keywords": [
-    "agent-skills",
-    "skills",
     "writing",
+    "editing",
     "writing-style",
-    "voice",
-    "claude-code",
-    "codex",
-    "opencode",
-    "gemini-cli"
-  ]
+    "style-guide",
+    "plain-language",
+    "press-release",
+    "postmortem",
+    "pr-faq",
+    "business-writing",
+    "technical-writing",
+    "humanize",
+    "atlan"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/atlan-oss/writing-skills#readme",
+  "supportUrl": "https://github.com/atlan-oss/writing-skills/issues",
+  "privacyPolicyUrl": "https://github.com/atlan-oss/writing-skills/blob/main/PRIVACY.md"
 }

@@ -13,7 +13,7 @@ jobs:
     permissions:
       contents: read
       # PyPI trusted publishing (OIDC) — configured on pypi.org:
-      # owner surendranb, repo writing-skills, workflow release.yml, env pypi.
+      # owner atlan-oss, repo writing-skills, workflow release.yml, env pypi.
       id-token: write
 
     steps:

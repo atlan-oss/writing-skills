@@ -1,18 +1,18 @@
 {
   "name": "writing-skills",
   "owner": {
-    "name": "Surendran B",
-    "url": "https://github.com/surendranb"
+    "name": "Atlan",
+    "url": "https://atlan.com"
   },
   "metadata": {
-    "description": "21 production writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7 character voices, as portable SKILL.md files.",
-    "version": "0.7.0"
+    "description": "Rewrite or draft text to a named standard: plain language, AP-style press releases, GOV.UK, Microsoft and Google developer style guides, business memos, blameless postmortems, Amazon PR/FAQs, and removing signs of AI writing. Each skill has clear rules and worked examples. No account needed. 21 skills, including 7 character voices.",
+    "version": "0.7.1"
   },
   "plugins": [
     {
       "name": "writing-skills",
       "source": "./",
-      "description": "21 production writing-style skills for AI agents: 14 measurable frameworks (plain language, ASD-STE100, AP journalism, GOV.UK, Microsoft style, Google SRE postmortems, Amazon PR/FAQ, de-AI) and 7 character voices, as portable SKILL.md files.",
+      "description": "Rewrite or draft text to a named standard: plain language, AP-style press releases, GOV.UK, Microsoft and Google developer style guides, business memos, blameless postmortems, Amazon PR/FAQs, and removing signs of AI writing. Each skill has clear rules and worked examples. No account needed. 21 skills, including 7 character voices.",
       "strict": false
     }
   ]
