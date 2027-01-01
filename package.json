@@ -1,11 +1,11 @@
 {
   "name": "writing-skills",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Procedural writing-style skills for agents — measurable standards, voice craft, and character voices as SKILL.md instructions.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/surendranb/writing-skills.git"
+    "url": "git+https://github.com/atlan-oss/writing-skills.git"
   },
   "files": [
     "plugin.json",
@@ -27,5 +27,5 @@
     "opencode",
     "claude-code"
   ],
-  "homepage": "https://writing-skills.builditwithai.xyz"
+  "homepage": "https://github.com/atlan-oss/writing-skills#readme"
 }

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.1 (2027-01-01)
+
+- Clearer listing: a name and description that say what the plugin writes. The skills have not changed.
+- The plugin is now published by Atlan, and its links point to `atlan-oss/writing-skills`.
+- Added an icon, documentation and support links, and a privacy page.
+
 ## 0.7.0 (2026-11-21)
 
 - Added `de-ai` skill: removes the patterns that mark text as AI-written, per

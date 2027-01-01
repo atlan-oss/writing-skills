@@ -25,7 +25,7 @@ One command, every agent on your machine.
 In Claude Code ([view on the Claude Marketplace](https://claude.com/plugins/writing-skills)):
 
 ```text
-/plugin marketplace add surendranb/writing-skills
+/plugin marketplace add atlan-oss/writing-skills
 /plugin install writing-skills@writing-skills
 ```
 
@@ -34,8 +34,8 @@ In Claude Code ([view on the Claude Marketplace](https://claude.com/plugins/writ
 
 | Harness | Command |
 | :--- | :--- |
-| Claude Code plugin | `/plugin marketplace add surendranb/writing-skills` then `/plugin install writing-skills@writing-skills` |
-| Codex ≥ 0.147 / Kiro | `git clone https://github.com/surendranb/writing-skills.git` — `plugin.json` is auto-discovered |
+| Claude Code plugin | `/plugin marketplace add atlan-oss/writing-skills` then `/plugin install writing-skills@writing-skills` |
+| Codex ≥ 0.147 / Kiro | `git clone https://github.com/atlan-oss/writing-skills.git` — `plugin.json` is auto-discovered |
 | npm | `npm install writing-skills` |
 | Python | `uv add writing-skills` or `pip install writing-skills` |
 

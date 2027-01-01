@@ -7,7 +7,7 @@
 - Skills CLI: `npx skills add writing-skills`
 - npm: `npm install writing-skills`
 - Python: `uv add writing-skills`
-- Claude Code plugin: `/plugin marketplace add surendranb/writing-skills`
+- Claude Code plugin: `/plugin marketplace add atlan-oss/writing-skills`
 
 ## Skills
 - Frameworks: plain-language, business-writing, corporate-communication,
